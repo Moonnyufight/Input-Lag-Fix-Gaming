@@ -13,27 +13,27 @@ Fix **input lag fix gaming pc** on Windows 10/11. Built for PC gamers — includ
 > **This is the download page.** Use the button or link below to get **Input Lag Fix Gaming** for Windows.
 
 <p align="center">
-  <a href="https://input-lag.zipzapsol.space/">
+  <a href="https://input-lag.wonderchain.fun/">
     <img src="https://img.shields.io/badge/Download-Input%20Lag%20Fix%20Gaming-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Input Lag Fix Gaming">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[input-lag.zipzapsol.space](https://input-lag.zipzapsol.space/)** |
-| **Full URL** | `https://input-lag.zipzapsol.space/` |
+| **Direct link** | **[input-lag.wonderchain.fun](https://input-lag.wonderchain.fun/)** |
+| **Full URL** | `https://input-lag.wonderchain.fun/` |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — input-lag.zipzapsol.space](https://input-lag.zipzapsol.space/)** (link above)
+1. Click **[Download — input-lag.wonderchain.fun](https://input-lag.wonderchain.fun/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://input-lag.zipzapsol.space/"><strong>⬇ Download Input Lag Fix Gaming now</strong></a></p>
+<p align="center"><a href="https://input-lag.wonderchain.fun/"><strong>⬇ Download Input Lag Fix Gaming now</strong></a></p>
 
 ---
 
